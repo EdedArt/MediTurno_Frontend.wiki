@@ -22,6 +22,16 @@ Este documento está dirigido a los desarrolladores de backend y frontend, arqui
 ### 1.4 Alcance del Producto
 MediTurno facilita la gestión integral de citas médicas a través de una aplicación web accesible desde cualquier dispositivo, mejorando la eficiencia del servicio médico, optimizando el uso de consultorios y automatizando recordatorios.
 
+### 1.5 Referencias
+- Casos de Uso 
+[Casos de Uso.docx](https://github.com/user-attachments/files/19946085/Casos.de.Uso.docx)
+
+- Historias de Usuario
+[Historias de Usuario.docx](https://github.com/user-attachments/files/19946094/Historias.de.Usuario.docx)
+
+- Requisitos Funcionales y No Funcionales
+[Requisitos Funcionales (No).docx](https://github.com/user-attachments/files/19946102/Requisitos.Funcionales.No.docx)
+
 ---
 
 ## 2. Descripción General
@@ -29,14 +39,14 @@ MediTurno facilita la gestión integral de citas médicas a través de una aplic
 ### 2.1 Perspectiva del Producto
 MediTurno es una solución de arquitectura distribuida compuesta por un cliente web único (responsivo y optimizado para móviles y escritorio) y un backend basado en una API REST. El sistema centraliza la interacción entre pacientes, médicos y administradores de forma segura.
 
-#### 📐 2.1.1 Presentación e Infraestructura Core
+#### 2.1.1 Presentación e Infraestructura Core
 La suite tecnológica del ecosistema está unificada bajo el siguiente Stack de desarrollo:
 * **Backend:** Java 17+ con el framework Spring Boot.
 * **Base de Datos:** MongoDB (Motor NoSQL documental para almacenamiento flexible de agendas e historiales).
 * **Despliegue Frontend Web:** Vercel Cloud Platform.
 * **Despliegue Backend y Persistencia:** Render Cloud Services.
 
-#### 🌐 2.1.2 Lista de Contexto
+#### 2.1.2 Lista de Contexto
 El sistema es accedido únicamente a través de navegadores web modernos e interactúa con los siguientes actores y servicios externos:
 * **Paciente:** Accede a la plataforma web para registrarse, buscar médicos, agendar, modificar o cancelar citas.
 * **Médico:** Accede al panel web para gestionar su disponibilidad de horarios y atender urgencias.
@@ -77,6 +87,29 @@ El backend de la aplicación web se fragmenta en los siguientes componentes lóg
 * **Plataforma Exclusiva:** El sistema no contará con instaladores ni aplicaciones para tiendas móviles (Play Store/App Store). Toda la experiencia de usuario se consolida en la aplicación web adaptativa.
 * **Modelo NoSQL:** Persistencia estructurada mediante documentos JSON/BSON flexibles en MongoDB, optimizando la velocidad de lectura de las agendas.
 * **Seguridad:** Comunicaciones cifradas estrictamente bajo protocolo HTTPS. El backend de Spring Boot implementará Spring Security y tokens JWT para validación de sesiones web.
+
+### 2.6 Documentación para el Usuario
+- Manual Web y Móvil
+- Ayuda en línea
+- Guía de Uso
+- Video explicando
+
+### 2.7 Supuestos y Dependencias
+
+- Se asume que los usuarios (pacientes, médicos y administradores) disponen de un dispositivo compatible (PC, laptop o smartphone) y acceso a Internet.
+- Se asume que los navegadores utilizados están actualizados a las versiones mínimas requeridas (Chrome 90+, Edge 90+, Firefox 88+, Opera 75+).
+- El proveedor de servicios de SMS y correo electrónico (notificaciones) estará activo y funcional 24/7.
+- Los usuarios manejarán sus credenciales de acceso de forma segura y no compartirán contraseñas.
+- El sistema contará con copias de seguridad automáticas para proteger los datos almacenados en la base de datos.
+- Se asumirá una carga inicial de hasta 500 usuarios concurrentes, con posibilidades de escalabilidad en el futuro.
+- La infraestructura del servidor tendrá configuraciones de alta disponibilidad y tolerancia a fallos básicos (RAID en discos, redundancia de red).
+- El sistema backend utilizará servicios de base de datos relacional (MySQL 8.0 o superior) y no relacional opcionalmente en futuras versiones.
+- Todas las comunicaciones serán cifradas mediante protocolo HTTPS, cumpliendo con políticas de seguridad de datos personales.
+- La interfaz de usuario seguirá principios de diseño responsivo para su correcta visualización en distintos tamaños de pantalla.
+- Se dependerá del cumplimiento normativo local sobre tratamiento de datos personales (por ejemplo, GDPR o equivalente nacional).
+- Se espera que el servidor de producción esté configurado con actualizaciones automáticas de seguridad.
+
+
 
 ---
 
