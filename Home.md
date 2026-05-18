@@ -1,4 +1,5 @@
 ## Especificación de Requisitos de Software (SRS)
+
 **Versión:** 1.0  
 **Preparado por:** Edgar Mauricio Arteaga Realpe  
 **Organización:** Centro Médico Virtual  
